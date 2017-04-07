@@ -21,3 +21,21 @@ use a hyphen to identify list items
 - item no.3 
 
 ---
+
+## links
+
+To attach a link to some text, put square brackets around the text, 
+and the link in parentheses afterwards.  E.g., link to
+
+[HCMID home page](https:hcmid.github.io/)
+
+---
+
+
+## Images
+
+The most import thing is probably your images!
+
+
+
+---
