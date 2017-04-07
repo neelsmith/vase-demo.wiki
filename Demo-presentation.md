@@ -27,7 +27,7 @@ use a hyphen to identify list items
 To attach a link to some text, put square brackets around the text, 
 and the link in parentheses afterwards.  E.g., link to
 
-[HCMID home page](https:hcmid.github.io/)
+[HCMID home page](http://hcmid.github.io/)
 
 ---
 
